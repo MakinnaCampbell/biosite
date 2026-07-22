@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+# Editor configurations, see https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+insert_final_newline = false
+trim_trailing_whitespace = true
+=======
+# Editor configurations, see https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+insert_final_newline = false
+trim_trailing_whitespace = true
+>>>>>>> 5fd79a633ae195980cf1e75c8a9c8b0934a84f38
